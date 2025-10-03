@@ -1,0 +1,3 @@
+../bf ./h*.bf m 3 > ./hello_world.bf.c
+tcc ./*.c -ohello_world
+./h*
